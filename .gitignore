@@ -1,0 +1,84 @@
+# =============================================================================
+# Retail Profitability Intelligence Platform — .gitignore
+# =============================================================================
+
+# ── Python cache ──────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+
+# ── Virtual environments ──────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+.env/
+
+# ── pytest ────────────────────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+coverage.xml
+*.cover
+
+# ── Jupyter ───────────────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# ── Environment variables and secrets ─────────────────────────────────────────
+.env
+.env.*
+.streamlit/secrets.toml
+
+# ── Local databases (generated at runtime, not source-controlled) ─────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Data files (download separately from Kaggle) ──────────────────────────────
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xls
+data/raw/*.json
+data/processed/*.csv
+data/processed/*.xlsx
+data/processed/*.parquet
+
+# Keep empty-directory markers so git tracks the folders
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+
+# ── OS-generated files ────────────────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ── IDE / editor ──────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.code-workspace
+*.swp
+*.swo
+*~
+
+# ── Distribution / packaging ──────────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+wheels/
+MANIFEST
+
+# ── Logs and temporary output ─────────────────────────────────────────────────
+*.log
+*.out
+*.tmp
+tmp/
+temp/
